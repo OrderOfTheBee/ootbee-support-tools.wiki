@@ -1,5 +1,11 @@
 This page lists various enhancements or features that are being considered for inclusion in future development of this addon. This is not yet an authoritative list and subject to change.
 
+## Testing
+
+* unit tests for fragments that are actually unit test-able
+* integration tests verifying web scripts don't fail and JSON-response web scripts return expected results
+* user interface tests verifying the tool HTML UI behaves / operates as expected
+
 ## Repository-tier
 
 * Workflow overviews / metrics allowing simplified view on completed and active workflows, current task assignents and states of task / workflow variables (i.e. read-only features of the workflow console in a more user-friendly style, better visualisations and cross-linking)
