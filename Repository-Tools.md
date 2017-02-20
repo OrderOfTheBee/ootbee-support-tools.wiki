@@ -6,6 +6,7 @@ All Repository-tier tools can be accessed from the Repository Admin Console whic
 Of course the specific protocol, host and port depend on the system you want to access. It is also possible to use a different endpoint instead of _/s/_, i.e. its long form _/service/_ alias or the SSO-enabled _/wcs/_ or _/wcservice/_.
 
 All tools provided by the OOTBee Support Tools addon will be grouped inside a group of the same name inside that Admin Console.
+
 ![OOTBee Support Tools group in Admin Console](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/admin-console-group.png)
 
 * [Active Sessions](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Active Sessions) - view active DB connections and user authentication tickets
