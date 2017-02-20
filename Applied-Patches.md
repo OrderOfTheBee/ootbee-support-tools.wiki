@@ -2,7 +2,7 @@ The Applied Patches tool shows all the [patch instances](http://dev.alfresco.com
 
 ![Applied Patches tool](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/applied-patches.png)
 
-Information presented on this screen include:
+Information presented on this screen includes:
 * ID: the configured (bean) ID of the patch instance when it was executed - note that any patch applied in earlier versions of Alfresco may no longer be included in the Spring configuration, but will still be listed here
 * Description: the description configured for the patch instance, which may have be localised for the locale the server was running in when the patch was applied
 * Applied on: the ISO 8601 timestamp for the date/time on which the patch was applied
