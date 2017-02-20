@@ -14,6 +14,7 @@ This page lists various enhancements or features that are being considered for i
 
 #### 0.0.1.0
 * Add an Aikau based tool to change/reset Log4J configurations, tail and download log files from Repository- or Share-tier
+* [#21](https://github.com/AFaust/ootbee-support-tools/issues/21) Reset of user / site dashboard configurations; removal of individual configured dashlets
 
 ## Planned
 
@@ -33,5 +34,4 @@ This page lists various enhancements or features that are being considered for i
 
 ### Share-tier
 
-* [#21](https://github.com/AFaust/ootbee-support-tools/issues/21) Cleanup, reset or bulk updates of dashboard configurations
 * View of installed modules (using Share manifest-based metadata)
