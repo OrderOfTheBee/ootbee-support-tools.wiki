@@ -1,0 +1,3 @@
+The System Performance tool provides some basic, high level graphs of the current load on the system. It shows the amount of memory allocated/used, the % of CPU load of the entire system compared to the load of the Repository Java process, and the number of currently active threads.
+
+![System Performance tool](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/system-performance.png)
