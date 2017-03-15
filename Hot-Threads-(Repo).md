@@ -1,3 +1,4 @@
 The Hot Threads tool is very similar to the [Thread Dump](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Thread%20Dump%20(Repo)) tool. It provides focussed thread dumps on the 5 most active threads in the system by using a single second long CPU monitoring session and determining the threads with the highest amount of CPU usage during that second.
+The page immediately takes a snapshot when it is loaded and additional snapshots may be taken by clicking the "Get another" button. Snapshots may be downloaded as text files using the "Save" actions.
 
 ![Hot Threads tool](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/hot-threads.png)
