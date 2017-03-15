@@ -1,0 +1,3 @@
+The Scheduled Jobs tool lists all the Quartz-based jobs registered with the single job scheduler configured in the default Alfresco application context. The tool displays the configured CRON expressions for CRON-based job triggers as well as previous/next trigger times for the job. Any job may be manually triggered to run immediately instead of waiting for the next trigger - doing so will not change the next/previous trigger times which only show the times based on the configured trigger.
+
+![Scheduled Jobs tool](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/scheduled-jobs.png)
