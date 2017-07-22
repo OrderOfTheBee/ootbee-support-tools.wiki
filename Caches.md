@@ -8,9 +8,9 @@ Information present in this tool includes:
 * Class: the actual implementation class for the cache instance
 * Size: the number of entries currently stored in the cache
 * Configured limit: the configured maximum number of entries that can be stored in the cache
-* # gets: the aggregated number of read accesses since the cache was instantiated
-* # hits: the aggregated number of read access hits
+* \# gets: the aggregated number of read accesses since the cache was instantiated
+* \# hits: the aggregated number of read access hits
 * Hit %: the relative amount of read access hits
-* # misses: the aggregated number of read access misses
+* \# misses: the aggregated number of read access misses
 * Miss %: the relative amount of read access misses
-* # evictions: the aggregated number of entries that have been evicted from the cache, either due to cache overflows (making room for other entries) or expiration (time to live / max idle time)
+* \# evictions: the aggregated number of entries that have been evicted from the cache, either due to cache overflows (making room for other entries) or expiration (time to live / max idle time)
