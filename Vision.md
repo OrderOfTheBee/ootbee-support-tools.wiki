@@ -1,1 +1,5 @@
-TBD
+The OOTBee Support Tools addon aims to extend the administration tooling that is available in Alfresco Content Services for easier state management, monitoring and support. The primary means this addon is to achieve this goal is to add tools to the Repository-tier administration console and the Share-tier "Admin Tools" page, or enhance existing ones - if possible - through standard extension points.
+
+The OOTBee Support Tools addon is a community-owned project managed by the Order of the Bee (OOTBee). It is meant to consolidate requirements and ideas for common functionalities from all of the Alfresco community without restricting its evolution by depending on a single individual to maintain the project.
+
+As a community-owned project, the addon aims to provide its functionality to all users of Alfresco Content Services without specific differentiations between Alfresco Community or Enterprise editions. The project does not refrain from re-implementing functionality that may currently be available for Alfresco Enterprise Edition exclusively when such functionality is of general relevance to all users and can be achieved within the confines of core APIs and extension points.
