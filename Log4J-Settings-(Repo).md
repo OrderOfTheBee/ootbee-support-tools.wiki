@@ -11,8 +11,12 @@ It is possible to disable the automatic reloading of the log output and to alter
 
 The log tailing is performed by attaching a new appender dynamically to the root logger. It is not required to modify the Log4J configuration files for this feature to work, which would be the case in the official Alfresco Support Tools addon. The dynamically registered appender collects log events in heap memory (limited to 10000 entries) and will be automatically removed once log messages have not been refreshed for more than 20 minutes, which either happens if the automatic refresh is disabled or the dialog is closed.
 
+![Log4J Settings tail log](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/log4j-settings-repo-tail-log.png)
+
 ### Repository Log Files
 This button will open a dialog that allows access to all log files on the server that can be associated with configured Log4J loggers. This dialog allows to open or download individual log files, as well as download a ZIP of multiple log files. This feature has been developed with security in mind, and ít will not allow access to any file that cannot be traced back to a Log4J file appender - either a simple or rolling one. This also means that changing the Log4J configuration for appenders will directly affect the log files accessible via the dialog. If an appender log name pattern is modified, all log files written with the old pattern will become inaccessible even if they are still present on the server.
+
+![Log4J Settings log files](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/log4j-settings-repo-log-files-.png)
 
 ### Loggers
 By default the tool will list all the explicitly configured loggers in its display table. This table includes information about the identity of the parent logger (from which a logger may inherit appenders and log settings), its inheritance state and access to details about the effective appenders for the logger. The log level setting for each logger can be changed inline via the provided drop down list, providing all supported Log4J log levels and the meta-value of UNSET, which removes any explicit setting for this logger and results in the logger inheriting the log level from its parent. The column for effective value shows the log level that will currently be used for filtering log events - for any logger without the setting value UNSET it should show the same value as in the setting column.
