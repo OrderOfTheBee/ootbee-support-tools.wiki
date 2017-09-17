@@ -4,6 +4,7 @@ The Log4J Settings tool provides various interactions with the Log4J logging sys
 
 ### Add logger
 It is possible to add a new logger to the list of configured / explicitly used loggers, and set a specific log level for the new logger. Other than via JMX or the official Alfresco Support Tools addon there is no requirement that the logger must have been already configured or used - it can be a completely arbitrary new one or on any intermediary level (e.g. parent package).
+Note: Though logger names are shown in an abbreviated form in the list of loggers, the full name (e.g. of a class / package) must always be used when defining a new logger.
 
 ### Tail Repository Log
 This button will open a continously refreshing dialog that shows log output that is directed to the appender of the root logger, similarly to the alfresco.log file. If any specific logger has been configured not to inherit the appender from its parent loggers, the log output of such logger will not be shown.
