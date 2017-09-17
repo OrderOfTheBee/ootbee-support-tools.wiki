@@ -8,4 +8,4 @@ All Share-tier tools can be accessed from the Share Admin Tools page typically f
 * [User Dashboards](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/User%20Dashboards) - re-initialise dashboards of any user
 
 #### Enhancements to existing tools
-* [Site Manager](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Site%20Manager) - re-initialise dashboards of any site
+* [Sites Manager](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Sites%20Manager) - re-initialise dashboards of any site
