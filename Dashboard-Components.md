@@ -1,0 +1,3 @@
+The Dashboard Components tool provides the ability to remove individual or a set of dashboard components from one or more user or site dashboards. The list of dashboard components can be filtered for specific dashboard types, owners, regions and component URLs. 
+
+![Dashboard Components tool](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/dashboard-components.png)
