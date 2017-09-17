@@ -1,0 +1,3 @@
+The Sites Manager has been enhanced to provide an addtional action for each site to reset the dashboard of that site. This will remove all dashboard components and their configuration, and re-initialise it using the current default configuration for the preset of the site.
+
+![Sites Manager - Reset Dashboard](https://raw.githubusercontent.com/OrderOfTheBee/ootbee-support-tools/master/images/sites-manager-reset-dashboard.png)
