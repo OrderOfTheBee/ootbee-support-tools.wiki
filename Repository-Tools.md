@@ -12,6 +12,7 @@ All tools provided by the OOTBee Support Tools addon will be grouped inside a gr
 * [Active Sessions](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Active%20Sessions) - view active DB connections and user authentication tickets
 * [Applied Patches](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Applied%20Patches) - view patches applied to the system
 * [Caches](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Caches) - view state of internal caches
+* [Command Console](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command%20Console) - extensible console tool for minimalistic utilities / admin operations
 * [Hot Threads](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Hot%20Threads%20(Repo)) - view subset of thread dump limited to active threads
 * [Log4J Settings](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Log4J%20Settings%20(Repo)) - view / manage settings for Log4J loggers
 * [System Performance](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/System%20Performance) - view basic performance / resource usage graphs
