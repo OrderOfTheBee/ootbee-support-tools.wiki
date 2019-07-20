@@ -4,9 +4,9 @@ The Command Console provides a simple console utility that exposes small adminis
 
 The Command Console can be extended by plugins to provide specific functionalities / commands. OOTBee Support Tools in version 1.1.0.0 provides the following default plugins / scopes:
 
-* ``[global](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command-Console#Global-Commands)`` - A global set of commands to provide the basic commands to inspect available plugins, switch active plugins and display a basic help
-* ``[permissions](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command-Console#Permissions-Plugin-Commands)`` - A small utility to check the effective permissions for a specific user on a specific node
-* ``[subsystems](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command-Console#Subsystems-Plugin-Commands)`` - A set of commands to inspect, modify and reset the configuration of subsystems, allowing the same kind of interaction as is provided by JMX for Alfresco Enterprise 
+* [global](#Global-Commands) - A global set of commands to provide the basic commands to inspect available plugins, switch active plugins and display a basic help
+* [permissions](#Permissions-Plugin-Commands) - A small utility to check the effective permissions for a specific user on a specific node
+* [subsystems](#Subsystems-Plugin-Commands) - A set of commands to inspect, modify and reset the configuration of subsystems, allowing the same kind of interaction as is provided by JMX for Alfresco Enterprise 
 
 ### General Command Behaviour
 
@@ -70,7 +70,7 @@ checks wether the specified user has been granted or denied a specific permissio
 
 ## Subsystems Plugin Commands
 
-The ``subsystems`` plugin provides commands to interact with the various subsystem instances active within an instance of Alfresco Repository, specifically to access their configuration properties, perform changes and revert any changes back to the original state as read from configuration files. Unless deactivated, the ``[PropertyBackedBeanPersister](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Persistent%20Subsystem%20Configuration)`` provided by OOTBee Support Tools since version 1.1.0.0 will persist any configuration changes in the Alfresco database and reload them after a restart of the Alfresco Repository. In installations of Alfresco Enterprise, the ``PropertyBackedBeanPersister`` provided by OOTBee Support Tools should be disabled in favor of using the Alfresco default persister.
+The ``subsystems`` plugin provides commands to interact with the various subsystem instances active within an instance of Alfresco Repository, specifically to access their configuration properties, perform changes and revert any changes back to the original state as read from configuration files. Unless deactivated, the [PropertyBackedBeanPersister](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Persistent%20Subsystem%20Configuration) provided by OOTBee Support Tools since version 1.1.0.0 will persist any configuration changes in the Alfresco database and reload them after a restart of the Alfresco Repository. In installations of Alfresco Enterprise, the ``PropertyBackedBeanPersister`` provided by OOTBee Support Tools should be disabled in favor of using the Alfresco default persister.
 
 #### listInstances
 
