@@ -4,9 +4,9 @@ The Command Console provides a simple console utility that exposes small adminis
 
 The Command Console can be extended by plugins to provide specific functionalities / commands. OOTBee Support Tools in version 1.1.0.0 provides the following default plugins / scopes:
 
-* ``[global](#Global-Commands)`` - A global set of commands to provide the basic commands to inspect available plugins, switch active plugins and display a basic help
-* ``[permissions](#Permissions-Plugin-Commands)`` - A small utility to check the effective permissions for a specific user on a specific node
-* ``[subsystems](#Subsystems-Plugin-Commands)`` - A set of commands to inspect, modify and reset the configuration of subsystems, allowing the same kind of interaction as is provided by JMX for Alfresco Enterprise 
+* ``[global](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command-Console#Global-Commands)`` - A global set of commands to provide the basic commands to inspect available plugins, switch active plugins and display a basic help
+* ``[permissions](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command-Console#Permissions-Plugin-Commands)`` - A small utility to check the effective permissions for a specific user on a specific node
+* ``[subsystems](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command-Console#Subsystems-Plugin-Commands)`` - A set of commands to inspect, modify and reset the configuration of subsystems, allowing the same kind of interaction as is provided by JMX for Alfresco Enterprise 
 
 ### General Command Behaviour
 
