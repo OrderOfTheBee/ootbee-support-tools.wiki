@@ -1,0 +1,3 @@
+The primary focus of the Repository module of the OOTBee Support Tools addon is to provide new or enhanced tools for the Administration Console, compatible with all Editions of Alfresco Content Services. The addon is not meant to make substantial changes to the core of Alfresco Content Services Repository, including patches, services or conceptual framework components. This page lists the few exceptions to that basic tenet.
+
+* [Persistent Subsystem Configuration](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Persistent%20Subsystem%20Configuration)
