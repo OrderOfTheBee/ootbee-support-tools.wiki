@@ -36,3 +36,7 @@ The ``PropertyBackedBeanPersister`` uses the Alfresco ``AttributeService`` to pe
 3. the name of the property
 
 This structure differs from the structure of Alfresco Enteprise Edition properties, which only use two keys and don't store individual values, rather than the entire map of all properties for a specific subsystem. As a result, the both persistence schemes are not directly compatible and kept separate to avoid potential side effects, if at some point the Enterprise Edition functionality is moved into the core by Alfresco. A layer of compatibility logic handles read access / removal of Enterprise Edition style properties, and can be selectively disabled.
+
+### Runtime Configuration
+
+Alfresco Community Edition does not provide a user interface to perform runtime changes of subsystem configuration properties. As a result, the only way to interact (indirectly) with the ``PropertyBackedBeanPersister`` is by either using the generic Java API of the Alfresco ``ChildApplicationContextFactory``, ``DefaultChildApplicationContextManager``, or other classes derived from / implementing the ``PropertyBackedBean`` interface - or use the ["subsystems" plugin to the OOTBee Support Tools Command Console](https://github.com/OrderOfTheBee/ootbee-support-tools/wiki/Command%20Console#Subsystems-Plugin-Commands).
